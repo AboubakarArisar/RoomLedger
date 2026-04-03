@@ -37,7 +37,7 @@ export function LoginForm() {
   }
 
   return (
-    <div className="w-full max-w-md rounded-[2rem] border border-white/10 bg-slate-950/70 p-8 shadow-2xl shadow-slate-950/60 backdrop-blur">
+    <div className="w-full max-w-md rounded-2xl border border-white/10 bg-slate-950/70 p-8 shadow-2xl shadow-slate-950/60 backdrop-blur">
       <p className="text-xs font-semibold uppercase tracking-[0.3em] text-cyan-300">Welcome Back</p>
       <h1 className="mt-4 text-4xl font-semibold tracking-tight text-white">Sign in</h1>
       <p className="mt-3 text-sm leading-6 text-slate-300">
@@ -47,7 +47,7 @@ export function LoginForm() {
         <label className="block">
           <span className="mb-2 block text-sm text-slate-200">Email</span>
           <input
-            className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white outline-none transition focus:border-cyan-300/60 focus:bg-white/10"
+            className="w-full rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-sm text-white outline-none transition focus:border-cyan-300/60 focus:bg-white/10"
             type="email"
             value={email}
             onChange={(event) => setEmail(event.target.value)}
@@ -58,7 +58,7 @@ export function LoginForm() {
         <label className="block">
           <span className="mb-2 block text-sm text-slate-200">Password</span>
           <input
-            className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-white outline-none transition focus:border-cyan-300/60 focus:bg-white/10"
+            className="w-full rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-sm text-white outline-none transition focus:border-cyan-300/60 focus:bg-white/10"
             type="password"
             value={password}
             onChange={(event) => setPassword(event.target.value)}
@@ -66,9 +66,9 @@ export function LoginForm() {
             required
           />
         </label>
-        {error ? <p className="rounded-2xl border border-rose-400/20 bg-rose-400/10 px-4 py-3 text-sm text-rose-200">{error}</p> : null}
+        {error ? <p className="rounded-lg border border-rose-400/20 bg-rose-400/10 px-4 py-3 text-sm text-rose-200">{error}</p> : null}
         <button
-          className="w-full rounded-2xl bg-cyan-300 px-4 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200 disabled:cursor-not-allowed disabled:opacity-60"
+          className="w-full rounded-lg bg-cyan-300 px-4 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-200 disabled:cursor-not-allowed disabled:opacity-60"
           disabled={isPending}
           type="submit"
         >
@@ -84,3 +84,4 @@ export function LoginForm() {
     </div>
   );
 }
+
